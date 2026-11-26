@@ -68,6 +68,8 @@ a { color: inherit; }
 .button-small { min-height: 38px; padding: 0 13px; border-color: var(--accent); color: var(--accent-bright); font-size: .7rem; }
 .login-submit { width: 100%; margin-top: 8px; }
 .gate-note { margin-top: 18px; color: var(--dim); font-size: .82rem; }
+.gate-password-note { display: flex; align-items: center; gap: 10px; margin: 15px 0 0; color: #58645b; font-size: .82rem; }
+.gate-password-note strong { padding: 5px 9px; border: 1px solid rgba(173,81,60,.28); background: rgba(255,250,240,.7); color: #ad513c; font: 600 .82rem var(--mono); letter-spacing: .08em; }
 
 /* App shell */
 .site { min-height: 100svh; }

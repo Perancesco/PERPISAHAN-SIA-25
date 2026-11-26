@@ -301,6 +301,18 @@
     updateMusicButton();
   }
 
+  function handleMusicPlaybackError() {
+    const code = audio.error?.code;
+    stopMusic();
+    if (code === 2 || code === 4) {
+      showToast('File lagu tidak termuat. Pastikan assets/audio ikut ter-deploy dan Output Directory Vercel diatur ke public.');
+    } else if (code === 3) {
+      showToast('File lagu terbaca, tapi format audionya gagal diputar oleh browser.');
+    } else {
+      showToast('Browser menolak pemutaran. Coba tekan tombol Musik setelah halaman terbuka.');
+    }
+  }
+
   async function switchSceneMusic() {
     if (!musicEnabled) return;
     const source = currentTrackPath();
@@ -318,8 +330,7 @@
       await audio.play();
       updateMusicButton();
     } catch {
-      stopMusic();
-      showToast('Browser belum bisa memutar audio. Coba tekan tombol musik lagi.');
+      handleMusicPlaybackError();
     }
   }
 
@@ -343,8 +354,7 @@
       await audio.play();
       updateMusicButton();
     } catch {
-      stopMusic();
-      showToast('Audio belum dapat diputar. Pastikan file musik tersedia.');
+      handleMusicPlaybackError();
     }
   });
 
