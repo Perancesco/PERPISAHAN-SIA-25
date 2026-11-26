@@ -4,8 +4,8 @@
   Isi path aset tanpa garis miring di depan agar bisa dibuka lokal dan online.
 */
 window.SIA25_CONFIG = {
-  photoPath: '', // contoh: 'assets/si-a25-last-frame.jpg'
-  mentimeterImagePath: '', // isi: 'assets/si-a25-mentimeter.png'
+  photoPath: 'assets/image/fotosia.jpeg', // foto bersama SI A 25 untuk frame terakhir
+  mentimeterImagePath: 'assets/image/mentimeter.jpeg', // hasil Mentimeter untuk halaman kelas
   qrImagePath: 'assets/image/mentimeterqr.png', // QR Mentimeter kelas
   messageCollectionUrl: '', // tempel link Mentimeter Word Cloud di sini
   musicTracks: {
